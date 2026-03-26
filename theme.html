@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Changer</title>
+    <style>
+        *{
+            padding: 0;
+            box-sizing: border-box;
+            margin: 0;
+            font-family:'Courier New', Courier, monospace;
+        }
+
+        .container{
+            width: 100%;
+            height: 100vh;
+            background-color: #541407;
+            color: white;
+            text-align: center;
+            font-size: 40px;
+            transition: background 0.3s;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button{
+            width: 200px;
+            text-align: center;
+            height: 40px;
+            font-size: 20px;
+            transition: background 0.3s;
+        }
+
+        .light{
+            background-color: #ffdbc5;
+            color: #2a2a2a;
+        }
+    </style>
+</head>
+<body>
+    <div id="container" class="container light">
+        <blockquote>
+            <p>"According to all known laws of aviation, there is no way a bee should be able to fly!"</p>
+            <cite>-Berry</cite>
+            <br>
+            <button onclick="colorChanger()" id="btn">Dark/Light</button>
+        </blockquote>
+    </div>
+
+    <script>
+        let box = document.getElementById("container");
+        let btn = document.getElementById('btn');
+        function colorChanger(){
+            box.classList.toggle("light");
+            box.classList.toggle('dark');
+
+            if(container.classList.contains("dark")){
+                btn.textContent = "Switch to Light";
+            }else{
+                btn.textContent = "Switch to Dark";
+            }
+        }
+    </script>
+</body>
+</html>
